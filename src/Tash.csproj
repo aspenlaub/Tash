@@ -46,8 +46,8 @@
     </Content>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Dvin" Version="2.0.2694.1198" />
-    <PackageReference Include="Microsoft.AspNetCore.OData" Version="9.7.0" />
+    <PackageReference Include="Dvin" Version="2.0.2714.512" />
+    <PackageReference Include="Microsoft.AspNetCore.OData" Version="9.7.1" />
   </ItemGroup>
   <ItemGroup>
     <DotNetCliToolReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Tools" Version="2.0.4" />
